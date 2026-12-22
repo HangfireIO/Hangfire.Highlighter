@@ -92,7 +92,7 @@ namespace Hangfire.Highlighter.Jobs
             using (var client = new HttpClient())
             {
                 var response = await client.PostAsync(
-                    @"http://hilite.me/api",
+                    @"https://hilite.me/api",
                     new FormUrlEncodedContent(new Dictionary<string, string>
                 {
                     { "lexer", "c#" },
